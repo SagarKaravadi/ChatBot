@@ -1,0 +1,29 @@
+PYTHON PROGRAMMING NOTES
+
+Python is a high-level programming language.
+
+Python supports different data types.
+
+1. Integer
+Integer represents whole numbers.
+Example: age = 22
+
+2. Float
+Float represents decimal numbers.
+Example: price = 99.50
+
+3. String
+String represents text.
+Example: name = "Sagar"
+
+4. List
+List is an ordered and mutable collection.
+Example: numbers = [10, 20, 30]
+
+5. Tuple
+Tuple is an ordered and immutable collection.
+Example: values = (10, 20, 30)
+
+6. Dictionary
+Dictionary stores data in key-value pairs.
+Example: student = {"name": "Sagar", "age": 22}

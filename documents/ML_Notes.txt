@@ -1,0 +1,14 @@
+MACHINE LEARNING NOTES
+
+Machine Learning is a branch of Artificial Intelligence.
+
+Supervised Learning uses labelled data.
+
+Unsupervised Learning uses unlabelled data.
+
+Reinforcement Learning learns through rewards and penalties.
+
+Examples:
+1. House price prediction.
+2. Customer segmentation.
+3. Game-playing AI.

@@ -1,0 +1,30 @@
+[
+    {
+        "page_content": "PYTHON PROGRAMMING NOTES\n\nPython is a high-level programming language.\n\nPython supports different data types.\n\n1. Integer\nInteger represents whole numbers.\nExample: age = 22",
+        "metadata": {
+            "source": "documents\\Python_Notes.txt",
+            "start_index": 0
+        }
+    },
+    {
+        "page_content": "2. Float\nFloat represents decimal numbers.\nExample: price = 99.50\n\n3. String\nString represents text.\nExample: name = \"Sagar\"",
+        "metadata": {
+            "source": "documents\\Python_Notes.txt",
+            "start_index": 175
+        }
+    },
+    {
+        "page_content": "4. List\nList is an ordered and mutable collection.\nExample: numbers = [10, 20, 30]\n\n5. Tuple\nTuple is an ordered and immutable collection.\nExample: values = (10, 20, 30)",
+        "metadata": {
+            "source": "documents\\Python_Notes.txt",
+            "start_index": 301
+        }
+    },
+    {
+        "page_content": "6. Dictionary\nDictionary stores data in key-value pairs.\nExample: student = {\"name\": \"Sagar\", \"age\": 22}",
+        "metadata": {
+            "source": "documents\\Python_Notes.txt",
+            "start_index": 472
+        }
+    }
+]
